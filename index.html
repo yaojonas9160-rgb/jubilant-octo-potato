@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eden Food - Le vrai goût du plaisir au Bénin</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <span>Eden Food</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#apropos">À Propos</a></li>
+                <li><a href="#temoignages">Témoignages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- WhatsApp Button (Fixed) -->
+    <a href="https://wa.me/22951315407" class="whatsapp-btn" target="_blank" title="Contactez-nous sur WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Hero Section / Banner -->
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <h1 class="hero-title">Eden Food</h1>
+            <p class="hero-slogan">Le vrai goût du plaisir au Bénin</p>
+            <p class="hero-subtitle">Découvrez une expérience culinaire unique avec nos plats africains et internationaux</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/22951315407" class="btn btn-primary" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Commander sur WhatsApp
+                </a>
+                <a href="#menu" class="btn btn-secondary">Voir le Menu</a>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="animated-shape shape-1"></div>
+            <div class="animated-shape shape-2"></div>
+            <div class="animated-shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="features-container">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Livraison Rapide</h3>
+                <p>Recevez vos commandes en moins de 30 minutes</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h3>Qualité Premium</h3>
+                <p>Ingrédients frais et de première qualité</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>Saveurs Authentiques</h3>
+                <p>Recettes traditionnelles et modernes</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Service Excellent</h3>
+                <p>Équipe dévouée à votre satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="section-header">
+            <h2>Notre Menu</h2>
+            <p>Une sélection variée de plats délicieux</p>
+        </div>
+
+        <!-- Menu Filters -->
+        <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="africain">Africain</button>
+            <button class="filter-btn" data-filter="international">International</button>
+            <button class="filter-btn" data-filter="boisson">Boissons</button>
+        </div>
+
+        <!-- Menu Items Gallery -->
+        <div class="menu-gallery">
+            <!-- Plats Africains -->
+            <div class="menu-card" data-category="africain">
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Attiéké">
+                    <div class="menu-overlay">
+                        <button class="btn-commander" onclick="orderWhatsApp('Attiéké')">Commander</button>
+                    </div>
+                </div>
+                <div class="menu-info">
+                    <h3>Attiéké</h3>
+                    <p>Semoule de manioc savamment préparée avec sauce d'accompagnement</p>
+                    <div class="menu-footer">
+                        <span class="price">2500 FCFA</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="africain">
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1609501676725-7186f017a4b8?w=400&h=300&fit=crop" alt="Grillades">
+                    <div class="menu-overlay">
+                        <button class="btn-commander" onclick="orderWhatsApp('Grillades')">Commander</button>
+                    </div>
+                </div>
+                <div class="menu-info">
+                    <h3>Grillades</h3>
+                    <p>Viandes grillées à la perfection avec accompagnements variés</p>
+                    <div class="menu-footer">
+                        <span class="price">4500 FCFA</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="africain">
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1585238341710-4b6c6650c914?w=400&h=300&fit=crop" alt="Aloco">
+                    <div class="menu-overlay">
+                        <button class="btn-commander" onclick="orderWhatsApp('Aloco')">Commander</button>
+                    </div>
+                </div>
+                <div class="menu-info">
+                    <h3>Aloco</h3>
+                    <p>Bananes plantains frites servies avec sauce épicée</p>
+                    <div class="menu-footer">
+                        <span class="price">1500 FCFA</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="africain">
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Riz Traditionnel">
+                    <div class="menu-overlay">
+                        <button class="btn-commander" onclick="orderWhatsApp('Riz Traditionnel')">Commander</button>
+                    </div>
+                </div>
+                <div class="menu-info">
+                    <h3>Riz Traditionnel</h3>
+                    <p>Riz cuit avec légumes et viande savoureuse</p>
+                    <div class="menu-footer">
+                        <span class="price">2800 FCFA</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plats Internationaux -->
+            <div class="menu-card" data-category="international">
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400&h=300&fit=crop" alt="Pizza Deluxe">
+                    <div class="menu-overlay">
+                        <button class="btn-commander" onclick="orderWhatsApp('Pizza Deluxe')">Commander</button>
+                    </div>
+                </div>
+                <div class="menu-info">
+                    <h3>Pizza Deluxe</h3>
+                    <p>Pizza artisanale avec fromage fondant et toppings premium</p>
+                    <div class="menu-footer">
+                        <span class="price">3500 FCFA</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="international">
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400&h=300&fit=crop" alt="Chawarma">
+                    <div class="menu-overlay">
+                        <button class="btn-commander" onclick="orderWhatsApp('Chawarma')">Commander</button>
+                    </div>
+                </div>
+                <div class="menu-info">
+                    <h3>Chawarma</h3>
+                    <p>Viande grillée dans pain pita avec sauce tzatziki</p>
+                    <div class="menu-footer">
+                        <span class="price">3000 FCFA</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="international">
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&h=300&fit=crop" alt="Tacos">
+                    <div class="menu-overlay">
+                        <button class="btn-commander" onclick="orderWhatsApp('Tacos')">Commander</button>
+                    </div>
+                </div>
+                <div class="menu-info">
+                    <h3>Tacos</h3>
+                    <p>Tacos savoureux avec garnitures fraiches et sauce épicée</p>
+                    <div class="menu-footer">
+                        <span class="price">2500 FCFA</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="international">
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop" alt="Burgers">
+                    <div class="menu-overlay">
+                        <button class="btn-commander" onclick="orderWhatsApp('Burgers')">Commander</button>
+                    </div>
+                </div>
+                <div class="menu-info">
+                    <h3>Burgers Gourmands</h3>
+                    <p>Burgers juteux avec viande grillée et légumes frais</p>
+                    <div class="menu-footer">
+                        <span class="price">3200 FCFA</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="international">
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1645112411341-6c4ee32510d8?w=400&h=300&fit=crop" alt="Pâtes">
+                    <div class="menu-overlay">
+                        <button class="btn-commander" onclick="orderWhatsApp('Pâtes')">Commander</button>
+                    </div>
+                </div>
+                <div class="menu-info">
+                    <h3>Pâtes Carbonara</h3>
+                    <p>Pâtes savoureuses à la sauce crémeuse et bacon croustillant</p>
+                    <div class="menu-footer">
+                        <span class="price">3000 FCFA</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Boissons -->
+            <div class="menu-card" data-category="boisson">
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1553530666-ba2a8e36c8fe?w=400&h=300&fit=crop" alt="Jus Naturels">
+                    <div class="menu-overlay">
+                        <button class="btn-commander" onclick="orderWhatsApp('Jus Naturels')">Commander</button>
+                    </div>
+                </div>
+                <div class="menu-info">
+                    <h3>Jus Naturels</h3>
+                    <p>Jus frais pressés selon la saison - mangue, orange, goyave</p>
+                    <div class="menu-footer">
+                        <span class="price">1500 FCFA</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="boisson">
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1602388113235-8dda4c96a052?w=400&h=300&fit=crop" alt="Smoothies">
+                    <div class="menu-overlay">
+                        <button class="btn-commander" onclick="orderWhatsApp('Smoothies')">Commander</button>
+                    </div>
+                </div>
+                <div class="menu-info">
+                    <h3>Smoothies Frais</h3>
+                    <p>Mélange délicieux de fruits frais - banane, fraise, ananas</p>
+                    <div class="menu-footer">
+                        <span class="price">2000 FCFA</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="boisson">
+                <div class="menu-image">
+                    <img src="https://images.unsplash.com/photo-1599599810694-cd5edc0f1f6b?w=400&h=300&fit=crop" alt="Eau Fraîche">
+                    <div class="menu-overlay">
+                        <button class="btn-commander" onclick="orderWhatsApp('Eau Fraîche')">Commander</button>
+                    </div>
+                </div>
+                <div class="menu-info">
+                    <h3>Eau Fraîche</h3>
+                    <p>Eau glacée avec citron et glaçons - rafraîchissante</p>
+                    <div class="menu-footer">
+                        <span class="price">500 FCFA</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À Propos Section -->
+    <section class="apropos" id="apropos">
+        <div class="apropos-container">
+            <div class="apropos-image">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop" alt="Propriétaire Eden Food">
+                <div class="image-frame"></div>
+            </div>
+            <div class="apropos-content">
+                <h2>À Propos de Nous</h2>
+                <p class="apropos-intro">Bienvenue chez Eden Food, votre destination culinaire à Natitingou</p>
+                <p>Eden Food est né d'une passion pour la cuisine authentique africaine et les saveurs internationales. Fondé par une entrepreneureure dynamique, notre restaurant propose une expérience gastronomique unique où tradition et modernité se rencontrent.</p>
+                <p>Nous croyons que chaque plat raconte une histoire et que la nourriture unit les gens. C'est pourquoi nous utilisons uniquement des ingrédients frais et de qualité supérieure pour préparer nos délicieuses créations.</p>
+                
+                <div class="apropos-features">
+                    <div class="apropos-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Ingrédients Premium</h4>
+                            <p>Sélection rigoureuse des meilleurs ingrédients</p>
+                        </div>
+                    </div>
+                    <div class="apropos-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Chefs Expérimentés</h4>
+                            <p>Équipe de cuisiniers talentueux et passionnés</p>
+                        </div>
+                    </div>
+                    <div class="apropos-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Service Impeccable</h4>
+                            <p>Dévouement total à la satisfaction des clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages Section -->
+    <section class="temoignages" id="temoignages">
+        <div class="section-header">
+            <h2>Nos Clients Sont Ravis</h2>
+            <p>Découvrez ce que nos clients disent de nous</p>
+        </div>
+
+        <div class="temoignages-container">
+            <div class="temoignage-card">
+                <div class="temoignage-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="temoignage-text">"Eden Food offre une excellente qualité de nourriture avec un service client remarquable. Les plats sont savoureux et la livraison est rapide. Je le recommande vivement!"</p>
+                <div class="temoignage-author">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop" alt="Client">
+                    <div>
+                        <h4>Marie Hounguè</h4>
+                        <p>Natitingou</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="temoignage-card">
+                <div class="temoignage-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="temoignage-text">"Les grillades sont incomparables! Chaque bouchée est une explosion de saveurs. Les prix sont raisonnables et l'équipe est très amicale. Merci Eden Food!"</p>
+                <div class="temoignage-author">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=50&h=50&fit=crop" alt="Client">
+                    <div>
+                        <h4>Jean-Pierre Adeyemi</h4>
+                        <p>Natitingou</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="temoignage-card">
+                <div class="temoignage-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="temoignage-text">"Les jus naturels sont vraiment frais et délicieux. La variété du menu me plaît beaucoup. Je reviens chaque semaine chez Eden Food!"</p>
+                <div class="temoignage-author">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50&h=50&fit=crop" alt="Client">
+                    <div>
+                        <h4>Aminata Diallo</h4>
+                        <p>Natitingou</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="temoignage-card">
+                <div class="temoignage-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="temoignage-text">"La pizzas et les pâtes sont preparées avec soin et goût. L'atmosphère est chaleureuse et les serveurs sont attentifs. Définitivement une référence à Natitingou!"</p>
+                <div class="temoignage-author">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=50&h=50&fit=crop" alt="Client">
+                    <div>
+                        <h4>Kofi Mensah</h4>
+                        <p>Natitingou</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>Restez Connecté</h2>
+            <p>Recevez nos offres spéciales et nos nouveaux plats</p>
+            <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                <input type="email" placeholder="Votre adresse e-mail" required>
+                <button type="submit" class="btn btn-primary">S'abonner</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Eden Food</h3>
+                <p>Le vrai goût du plaisir au Bénin</p>
+                <div class="footer-social">
+                    <a href="https://wa.me/22951315407" title="WhatsApp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://facebook.com" title="Facebook" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://instagram.com" title="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://tiktok.com" title="TikTok" target="_blank"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Liens Rapides</h4>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#apropos">À Propos</a></li>
+                    <li><a href="#temoignages">Témoignages</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +229 51 31 54 07</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Natitingou, Bénin</li>
+                    <li><i class="fas fa-envelope"></i> contact@edenfood.bj</li>
+                    <li><i class="fas fa-clock"></i> 10h - 22h (Tous les jours)</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Horaires</h4>
+                <ul>
+                    <li>Lundi - Vendredi: 11h - 22h</li>
+                    <li>Samedi: 10h - 23h</li>
+                    <li>Dimanche: 10h - 21h</li>
+                    <li><strong>Livraison jusqu'à 22h</strong></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Eden Food. Tous droits réservés. | <a href="#">Politique de Confidentialité</a> | <a href="#">Conditions d'Utilisation</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
